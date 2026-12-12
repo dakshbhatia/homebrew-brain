@@ -1,6 +1,6 @@
 cask "brain-life" do
-  version "0.1.2"
-  sha256 "3888cda2ea3865cbed6b831417b4e24577026751d925824a504a9b4d8c28aba9"
+  version "0.1.3"
+  sha256 "99ca5f63fb85c2d4ecd92963b675136785efcd6edee72405a3d499f3e4f523bf"
 
   # script/release.sh fills version and sha256 from the built DMG; the URL is live once the DMG is
   # attached to the GitHub release of dakshbhatia/brain-life (dist/INTEGRATION.md, "Publishing").
