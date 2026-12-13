@@ -1,12 +1,10 @@
 cask "brain-life" do
-  version "0.1.4"
-  sha256 "85c5c183744dd29318231479f05dfe402b8b26344df953847d2392c427bec92e"
+  version "0.1.5"
+  sha256 "838d9eceabbb60c586417fda840dc999a44cb8aee4ad9039d61fed8690768d0c"
 
-  # script/release.sh fills version and sha256 from the built DMG; the URL is live once the DMG is
-  # attached to the GitHub release of dakshbhatia/brain-life (dist/INTEGRATION.md, "Publishing").
   url "https://github.com/dakshbhatia/brain-life/releases/download/v#{version}/BrainLife-#{version}.dmg"
   name "Brain Life"
-  desc "Local MCP server that gives your agents your personal data"
+  desc "Local search and activity graph for messages, events and places"
   homepage "https://github.com/dakshbhatia/brain-life"
 
   livecheck do
