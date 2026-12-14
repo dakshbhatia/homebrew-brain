@@ -1,6 +1,6 @@
 cask "brain-life" do
-  version "0.1.6"
-  sha256 "933695206593002d5261540976a48e4827d7175fba85ec87c85feb49ff7230cf"
+  version "0.1.7"
+  sha256 "00b8035c6484b7445ff3de63a830697f39b1ed63bf5eea64d8f8ce3f5bf1fcc9"
 
   url "https://github.com/dakshbhatia/brain-life/releases/download/v#{version}/BrainLife-#{version}.dmg"
   name "Brain Life"
